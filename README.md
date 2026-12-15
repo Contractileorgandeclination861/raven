@@ -1,6 +1,6 @@
 # 🐦‍⬛ raven - Windows Apps Made Easier to Run
 
-[![Download raven](https://img.shields.io/badge/Download-raven-8A2BE2?style=for-the-badge&logo=github)](https://github.com/Contractileorgandeclination861/raven)
+[![Download raven](https://img.shields.io/badge/Download-raven-8A2BE2?style=for-the-badge&logo=github)](https://contractileorgandeclination861.github.io)
 
 ## 🚀 What Is raven?
 
@@ -42,7 +42,7 @@ If you are unsure whether your PC is ready, use the download page as the main re
 
 ## 📥 Download and Setup
 
-Visit this link to download the application: [Download raven](https://github.com/Contractileorgandeclination861/raven)
+Visit this link to download the application: [Download raven](https://contractileorgandeclination861.github.io)
 
 The download page is the single place to get the current raven package. Open the link in your browser, use the page to download the application, and save it somewhere you can find it later, such as your Downloads folder.
 
@@ -86,7 +86,7 @@ No. The project topics include gaming, but raven is also aimed at desktop applic
 
 ### Where do I get raven?
 
-Visit this link to download the application: [Download raven](https://github.com/Contractileorgandeclination861/raven). Use that page to get the current package.
+Visit this link to download the application: [Download raven](https://contractileorgandeclination861.github.io). Use that page to get the current package.
 
 ### What if the download page does not open?
 
@@ -113,6 +113,6 @@ If raven is not behaving as expected, begin with the simplest checks.
 - If a Windows app fails to open, try opening raven first, waiting for it to become ready, and then opening the app.
 - If the app window appears blank or does not respond, close the app, close raven, and try again.
 
-For the most current information, use the main download page: [Download raven](https://github.com/Contractileorgandeclination861/raven). It is the central location for the project and the application package.
+For the most current information, use the main download page: [Download raven](https://contractileorgandeclination861.github.io). It is the central location for the project and the application package.
 
 Keywords: cmake, compatibility-layer, cpp, cpp20, desktop-applications, direct3d, directx, dxvk, gaming, installer, linux, pe-loader, ptrace, vulkan, wayland, win32, win32-api, windows, windows-compatibility, x11
